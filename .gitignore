@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Misc
+*.log
+.env
